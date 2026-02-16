@@ -1,4 +1,4 @@
-#include<stdio.c>
+#include<stdio.h>
 int main(){
 	int a, b, temp;
 	printf("Enter first number: ");
@@ -8,5 +8,5 @@ int main(){
 	temp = a;
 	a = b;
 	b = temp;
-	printf("a = %d \n b = %d", a, b);
+	printf("After Swap\na = %d \nb = %d\n", a, b);
 }
